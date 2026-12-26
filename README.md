@@ -86,6 +86,8 @@ Every page above also has a plain Markdown version (about, products, platforms, 
 - [data/site.json](https://gofairgeo.github.io/gofairgeo-en3/data/site.json) — full structured export
 - [sitemap.xml](https://gofairgeo.github.io/gofairgeo-en3/sitemap.xml) / [robots.txt](https://gofairgeo.github.io/gofairgeo-en3/robots.txt)
 
+- [Gofair-whitepaper.pdf](https://gofairgeo.github.io/gofairgeo-en3/Gofair-whitepaper.pdf) — text-only whitepaper / 无图白皮书
+
 ## Note
 
 Content is generated from the brand owner's submitted data.  
